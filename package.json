@@ -1,0 +1,16 @@
+{
+  "name": "gomoku-game",
+  "version": "1.0.0",
+  "description": "一个简单的五子棋游戏",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && vite build",
+    "typecheck": "tsc --noEmit",
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vite": "^5.0.10"
+  }
+}
